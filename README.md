@@ -34,9 +34,9 @@ try {
 
 ## Services in this release
 
-- `appforges.creative.v1` 0.73.42
-- `appforges.iam.v1` 0.73.42
-- `appforges.pinpage.v1` 0.73.42
+- `appforges.creative.v1` 0.73.43
+- `appforges.iam.v1` 0.73.43
+- `appforges.pinpage.v1` 0.73.43
 
 Wire payloads are snake_case and pass through untouched; see the API
 reference at https://developer.appforges.com.
